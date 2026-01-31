@@ -1,0 +1,2 @@
+# lab3_mini_IDS
+USC _EE533_1/30/2026
